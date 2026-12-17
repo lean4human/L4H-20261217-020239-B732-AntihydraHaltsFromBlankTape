@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-020239-B732-AntihydraHaltsFromBlankTape",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e17ee7ba2f781562614f2fdfcaf2c21ca44cd0713682bd66ff79cc6642e4064b",
+      "source": {
+        "revision": "72c4fe965d33bae4d66ffb1ff9a045a03087be3a",
+        "path": "README.md",
+        "sha256": "0c125a41f3e12375fb25f8845b23425f9a03f3006ad177649938bef0ca96a665",
+        "authors": [
+          "Shawn Ligocki"
+        ],
+        "locator": "Ligocki, 6 July 2024, the question immediately before the Antihydra heading. The bbchallenge Collaboration, Section 1.2, Conjecture 1.1 and Appendix C.",
+        "prior_credit": "mxdys discovered and shared the machine on 28 June 2024. Racheline (Rachel Hunter) found its accelerated transition rules. Shawn Ligocki published the equivalent orbit question."
+      },
+      "reading": {
+        "en": {
+          "statement": "Antihydra is the six-state, two-symbol Turing machine below. The two columns give the instructions for the symbol read.\n\n$$\n\\begin{array}{c|cc}\n\\text{State} & 0 & 1 \\\\ \\hline\nA & \\mathtt{1RB} & \\mathtt{1RA} \\\\\nB & \\mathtt{0LC} & \\mathtt{1LE} \\\\\nC & \\mathtt{1LD} & \\mathtt{1LC} \\\\\nD & \\mathtt{1LA} & \\mathtt{0LB} \\\\\nE & \\mathtt{1LF} & \\mathtt{1RE} \\\\\nF & \\mathtt{---} & \\mathtt{0RA} \\\\\n\\end{array}\n$$\n\nProve that the machine halts or prove that it runs forever.\n\nThe bbchallenge Collaboration identifies nonhalting of Antihydra with Conjecture 1.1. In the orbit of $8$ under $H(n)=\\lfloor 3n/2\\rfloor$, every finite prefix has at most twice as many odd terms as even terms.\n\nThis determines the behavior of one machine in the classification for $\\mathrm{BB}(6)$. Determining the exact sixth Busy Beaver value requires a halting run that attains the maximum and a matching upper bound for all halting machines in this class.",
+          "title": "Does Antihydra halt on a blank tape?",
+          "value": "Classifies a named six-state Busy Beaver holdout. The frozen machine fixes the tape, the initial state and the unique halting entry for either outcome."
+        },
+        "zh": {
+          "statement": "反九头蛇（Antihydra）是下表给出的六状态、二符号图灵机。两列分别给出读到对应符号时的指令。\n\n$$\n\\begin{array}{c|cc}\n\\text{状态} & 0 & 1 \\\\ \\hline\nA & \\mathtt{1RB} & \\mathtt{1RA} \\\\\nB & \\mathtt{0LC} & \\mathtt{1LE} \\\\\nC & \\mathtt{1LD} & \\mathtt{1LC} \\\\\nD & \\mathtt{1LA} & \\mathtt{0LB} \\\\\nE & \\mathtt{1LF} & \\mathtt{1RE} \\\\\nF & \\mathtt{---} & \\mathtt{0RA} \\\\\n\\end{array}\n$$\n\n请证明这台机器会停机，或证明它会一直运行。\n\nbbchallenge 协作组的猜想 1.1 与反九头蛇不停机等价。从 $8$ 出发反复应用 $H(n)=\\lfloor 3n/2\\rfloor$ 所得序列中，每个有限前缀的奇数项个数至多是偶数项个数的两倍。\n\n这道子题判定 $\\mathrm{BB}(6)$ 分类中的一台机器。精确求出第六个忙海狸数，还需要一条达到最大步数的停机运行，以及对这类所有停机机器成立的同一上界。",
+          "title": "从空白纸带启动后，反九头蛇（Antihydra）会停机吗？",
+          "value": "判定一台有专名的六状态忙海狸待定机器。固定模型明确给出纸带、初始状态和唯一的停机表项，允许证明停机或不停机。"
+        }
+      }
+    }
+  }
 }
